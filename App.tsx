@@ -1,10 +1,11 @@
-import { View } from 'react-native';
-import { MainScreen } from './src/screens/MainScreen'
+import React from 'react';
+import { NavigationContainer } from '@react-navigation/native';
+import AppStack from './src/routes/stack.routes';
 
 export default function App() {
   return (
-    <View style={{ flex: 1, backgroundColor: 'red', padding: 25 }}>
-      <MainScreen />
-    </View>
+    <NavigationContainer>
+      <AppStack />
+    </NavigationContainer>
   );
 }

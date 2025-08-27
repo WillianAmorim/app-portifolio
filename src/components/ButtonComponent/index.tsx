@@ -3,7 +3,7 @@ import { Pressable, Text, Linking } from 'react-native';
 import { styles } from './style';
 
 type ButtonProps = {
-    label: string; // texto que será exibido
+    label: string;
     url: string
 };
 
